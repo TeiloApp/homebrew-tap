@@ -2,17 +2,17 @@
 class Teilo < Formula
   desc "Sync local markdown with Teilo cloud"
   homepage "https://teilo.app"
-  version "0.2.2"
+  version "0.3.0"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/teiloapp/homebrew-tap/releases/download/cli-v0.2.2/teilo-darwin-arm64.tar.gz"
-      sha256 "2bb76df4e5b769ebb73a9a1291e17e14dbe75d5f03b5d00da8c5fa05d1011d91"
+      url "https://github.com/teiloapp/homebrew-tap/releases/download/cli-v0.3.0/teilo-darwin-arm64.tar.gz"
+      sha256 "232942ed132b83ab27fab2dafb2d71d3be7eab3f001b339f4ab2a7ba9610d1ed"
     end
     on_intel do
-      url "https://github.com/teiloapp/homebrew-tap/releases/download/cli-v0.2.2/teilo-darwin-x64.tar.gz"
-      sha256 "3637d3a02f59eeb9062debd13d961efd241b69d8b0fa46d2076e9d8a6dbd105d"
+      url "https://github.com/teiloapp/homebrew-tap/releases/download/cli-v0.3.0/teilo-darwin-x64.tar.gz"
+      sha256 "7842234a04e7e9fe0f53f96273833d4dfb8cf15797679d3bd9c4847331ec534e"
     end
   end
 
